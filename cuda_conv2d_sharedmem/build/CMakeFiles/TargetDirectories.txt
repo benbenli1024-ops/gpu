@@ -1,0 +1,3 @@
+/home/lyg/code/github/gpu/cuda_conv2d_sharedmem/build/CMakeFiles/cuda_conv2d_sharedmem.dir
+/home/lyg/code/github/gpu/cuda_conv2d_sharedmem/build/CMakeFiles/edit_cache.dir
+/home/lyg/code/github/gpu/cuda_conv2d_sharedmem/build/CMakeFiles/rebuild_cache.dir
